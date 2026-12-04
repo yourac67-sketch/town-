@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>PROJECT METROPOLIS 3D</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="top"><b id="cname" title="クリックで改名">Metropolis</b><span id="time"></span><span id="pop"></span><span id="money"></span>
+<span id="spd"><button data-s="0">⏸</button><button data-s="1" class="on">1×</button><button data-s="2">2×</button><button data-s="4">4×</button></span><button id="menuBtn">☰ メニュー</button></div>
+<div id="left"></div>
+<div id="right"><div id="info">何も選択されていません</div><hr><div id="stats"></div><canvas id="chart" width="216" height="80"></canvas>
+<div id="taxes">税率<br><label>住宅 <input type="range" min="0" max="20" id="txR"> <span id="tvR"></span>%</label><br><label>商業 <input type="range" min="0" max="20" id="txC"> <span id="tvC"></span>%</label><br><label>工業 <input type="range" min="0" max="20" id="txI"> <span id="tvI"></span>%</label></div></div>
+<div id="hint">左クリック:ツール使用 / 右ドラッグ:回転 / ホイール:ズーム / WASD:移動 / Q・E:高さ / F:フォーカス / Space:一時停止 / Esc:メニュー　画質<select id="q"><option value="0">低</option><option value="1" selected>中</option><option value="2">高</option></select> <span id="fps"></span></div>
+<div id="menu" class="hide"><div class="box"><h2>PROJECT METROPOLIS 3D</h2>
+<button id="bResume">再開</button> <button id="bSave">セーブ</button> <button id="bNew">新規都市</button><br>
+<select id="saves"></select> <button id="bLoad">ロード</button><br>
+<button id="bExp">JSONエクスポート</button> <label class="fb">JSONインポート<input id="imp" type="file" accept=".json" hidden></label><br>
+音量 <input id="vol" type="range" min="0" max="1" step=".05" value=".5">
+<p>道路を引く → 区画(住宅/商業/工業)を塗る → 発電所を置くと街が自動で成長します。区画は道路から2マス以内にあると建物が建ちます。学校・病院・公園・消防署の近く(7マス以内)でレベルが上がります。</p></div></div>
+<div id="msg" class="hide"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/state.js"></script><script src="js/world.js"></script><script src="js/ui.js"></script><script src="js/main.js"></script>
+</body></html>
